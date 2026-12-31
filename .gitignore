@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local vector database
+chroma_db/
+
+# Student data / uploads / local state
+student_data/
+data/
+uploads/
+*.sqlite
+*.db
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
