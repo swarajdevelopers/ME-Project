@@ -26,9 +26,10 @@ M.E. Computer Engineering research prototype.
 ```powershell
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.lock.txt
 Copy-Item .env.example .env
 ```
+*(Use `requirements.lock.txt` on Windows for exact verified package versions; `requirements.txt` contains the flexible version ranges.)*
 Then edit `.env` and set the model you pulled (for example):
 ```env
 OLLAMA_MODEL=llama3.2:3b
@@ -96,6 +97,7 @@ Tests mock external dependencies so they do not require Ollama or internet acces
 .gitignore
 AGENTS.md
 app.py
+requirements.lock.txt
 requirements.txt
 src/
   config.py
